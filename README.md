@@ -1,25 +1,25 @@
 
 
 
-# 🌐 Archana B Y - Portfolio
+# Archana B Y - Portfolio
 
 Welcome to my personal portfolio website built using **React**, **Vite**, and **Styled Components**. This portfolio showcases my projects, technical skills, experience, and provides a way to connect with me.
 
-## 🚀 Live Demo
+
 
 🔗 **Portfolio:** https://archana-144.github.io/portfolio/
 
-## ✨ Features
+##  Features
 
-- 🏠 Responsive Home Page
-- 👩 About Me
-- 🎓 Education
-- 💼 Experience
-- 🛠 Technical Skills
-- 📂 Featured Projects
-- 📧 Contact Form (EmailJS)
-- 🌙 Light/Dark Theme
-- 📱 Mobile Responsive Design
+-  Responsive Home Page
+-  About Me
+-  Education
+-  Experience
+-  Technical Skills
+-  Featured Projects
+-  Contact Form (EmailJS)
+-  Light/Dark Theme
+-  Mobile Responsive Design
 
 ---
 
@@ -98,10 +98,10 @@ npm run build
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and available under the MIT License.
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+
