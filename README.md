@@ -9,11 +9,6 @@ Welcome to my personal portfolio website built using **React**, **Vite**, and **
 
 🔗 **Portfolio:** https://archana-144.github.io/portfolio/
 
-Example:
-https://archana-144.github.io/portfolio/
-
----
-
 ## ✨ Features
 
 - 🏠 Responsive Home Page
